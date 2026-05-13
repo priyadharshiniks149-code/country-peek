@@ -73,14 +73,14 @@ function Home() {
         </div>
       )}
 
-      {!loading &&
-        !error &&
-        countries.length === 0 &&
-        !query && (
-          <p className="home__status">
-            Start searching to explore countries.
-          </p>
-        )}
+    {!loading &&
+  !error &&
+  countries.length === 0 &&
+  !query.trim() && (
+    <p className="home__status">
+      Start searching to explore countries.
+    </p>
+)}
     </div>
   )
 }
